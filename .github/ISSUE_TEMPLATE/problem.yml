@@ -1,0 +1,44 @@
+name: Something is not working
+description: ExpandVRC did something wrong, or did nothing.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: This page is public. Please leave out passwords, links containing `#token=`, and other people's names.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can it be made to happen again?
+      placeholder: |
+        1. Open the Voice page
+        2. ...
+  - type: input
+    id: version
+    attributes:
+      label: ExpandVRC version
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Windows version
+      options: [Windows 11, Windows 10, Something else]
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Headset, or other apps involved
+      placeholder: Desktop, Quest 3, VRCOSC, OBS...
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+      description: Screenshots help. The Activity panel in ExpandVRC can export diagnostics; look through the file before attaching it.
